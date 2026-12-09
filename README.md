@@ -1,25 +1,25 @@
-# Analiza vânzărilor online
+# Analiza vanzarilor online
 
-Proiect Python pentru gestionarea inventarului și a coșului de cumpărături.
+Proiect Python pentru gestionarea inventarului si a cosului de cumparaturi.
 
 ## Rulare
 
 `python main.py`
 
-Programul selectează aleatoriu trei produse distincte aflate în stoc, adaugă
-câte o bucată din fiecare în coș și afișează produsele și totalul de plată.
-Rulările pot afișa produse diferite.
+Programul selecteaza aleatoriu trei produse distincte aflate in stoc, adauga
+cate o bucata din fiecare in cos si afiseaza produsele si totalul de plata.
+Rularile pot afisa produse diferite.
 
 ## Clase
 
-- `Product` păstrează numele, prețul și cantitatea unui produs. Poate afișa
-  aceste date și actualiza cantitatea.
-- `ProductManager` gestionează inventarul. Poate adăuga și afișa produsele,
-  calcula valoarea inventarului și elimina un produs după nume.
-- `Cart` adaugă produse în coș, afișează conținutul și calculează totalul.
-  Cantitatea din coș este ținută separat de cantitatea din inventar.
+- `Product` pastreaza numele, pretul si cantitatea unui produs. Poate afisa
+  aceste date si actualiza cantitatea.
+- `ProductManager` gestioneaza inventarul. Poate adauga si afisa produsele,
+  calcula valoarea inventarului si elimina un produs dupa nume.
+- `Cart` adauga produse in cos, afiseaza continutul si calculeaza totalul.
+  Cantitatea din cos este tinuta separat de cantitatea din inventar.
 
-Funcțiile de afișare a inventarului rămân disponibile în ProductManager.
-Demonstrația finală din main.py afișează coșul, conform etapei de îmbinare.
+Functiile de afisare a inventarului raman disponibile in ProductManager.
+Demonstratia finala din main.py afiseaza cosul, conform etapei de imbinare.
 
-Git ignoră fișierul local `config.json` și capturile de ecran.
+Git ignora fisierul local `config.json` si capturile de ecran.
